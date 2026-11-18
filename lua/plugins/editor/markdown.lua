@@ -22,6 +22,11 @@ return {
         custom = {
           todo = { raw = "[-]", rendered = "󰥔 ", highlight = "RenderMarkdownTodo" },
           waiting = { raw = "[>]", rendered = "󰦖 ", highlight = "DiagnosticWarn" },
+          -- 진행 단계: PLANNING -> SPECIFYING -> IMPLEMENTING -> REVIEWING(TESTING)
+          planning = { raw = "[p]", rendered = "󰌶 ", highlight = "DiagnosticHint" },
+          specifying = { raw = "[s]", rendered = "󰈙 ", highlight = "DiagnosticInfo" },
+          implementing = { raw = "[i]", rendered = "󰅩 ", highlight = "DiagnosticWarn" },
+          reviewing = { raw = "[r]", rendered = "󰍉 ", highlight = "DiagnosticOk" },
           progress = { raw = "[/]", rendered = "󰦕 ", highlight = "DiagnosticInfo" },
           blocked = { raw = "[!]", rendered = "󰗖 ", highlight = "DiagnosticError" },
           question = { raw = "[?]", rendered = "󰘥 ", highlight = "DiagnosticHint" },
