@@ -32,6 +32,8 @@ local opts = {
 
 -- Load the options from the config/options.lua file
 require("config.options")
+-- Hand yanks back to the terminal of whoever connected over ssh/mosh
+require("config.remote_clipboard")
 -- Load user-defined theme overrides
 require("config.theme")
 -- Load the keymaps from the config/keymaps.lua file.
