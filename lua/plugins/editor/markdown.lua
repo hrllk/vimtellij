@@ -27,6 +27,10 @@ return {
           specifying = { raw = "[s]", rendered = "󰈙 ", highlight = "DiagnosticInfo" },
           implementing = { raw = "[i]", rendered = "󰅩 ", highlight = "DiagnosticWarn" },
           reviewing = { raw = "[r]", rendered = "󰨮 ", highlight = "DiagnosticOk" },
+          -- 조사 상태: 분석 / 확인 / 검토
+          analyzing = { raw = "[a]", rendered = "󰍉 ", highlight = "DiagnosticInfo" }, -- md-magnify
+          checking = { raw = "[c]", rendered = "󰏒 ", highlight = "DiagnosticHint" }, -- md-owl
+          examining = { raw = "[e]", rendered = " ", highlight = "DiagnosticOk" }, -- oct-code_review
           progress = { raw = "[/]", rendered = "󰦕 ", highlight = "DiagnosticInfo" },
           blocked = { raw = "[!]", rendered = "󰗖 ", highlight = "DiagnosticError" },
           question = { raw = "[?]", rendered = "󰘥 ", highlight = "DiagnosticHint" },
