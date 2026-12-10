@@ -24,7 +24,7 @@ return {
           waiting = { raw = "[>]", rendered = "󰏥 ", highlight = "DiagnosticWarn" },
           -- 진행 단계: PLANNING -> SPECIFYING -> IMPLEMENTING -> REVIEWING(TESTING)
           planning = { raw = "[p]", rendered = "󰟶 ", highlight = "DiagnosticHint" },
-          specifying = { raw = "[s]", rendered = "󰈙 ", highlight = "DiagnosticInfo" },
+          specifying = { raw = "[s]", rendered = "󰈮 ", highlight = "DiagnosticInfo" },
           implementing = { raw = "[i]", rendered = "󰖷 ", highlight = "Constant" },
           reviewing = { raw = "[r]", rendered = "󰨮 ", highlight = "DiagnosticOk" },
           -- 조사 상태: 분석 / 확인
