@@ -21,16 +21,16 @@ return {
         -- raw 는 소문자로 비교되며, 대괄호 뒤에 공백이 있어야 치환된다.
         custom = {
           todo = { raw = "[-]", rendered = "󰥔 ", highlight = "RenderMarkdownTodo" },
-          waiting = { raw = "[>]", rendered = "󰦖 ", highlight = "DiagnosticWarn" },
+          waiting = { raw = "[>]", rendered = "󰏥 ", highlight = "DiagnosticWarn" },
           -- 진행 단계: PLANNING -> SPECIFYING -> IMPLEMENTING -> REVIEWING(TESTING)
           planning = { raw = "[p]", rendered = "󰟶 ", highlight = "DiagnosticHint" },
           specifying = { raw = "[s]", rendered = "󰈙 ", highlight = "DiagnosticInfo" },
-          implementing = { raw = "[i]", rendered = "󰅩 ", highlight = "DiagnosticWarn" },
+          implementing = { raw = "[i]", rendered = "󰖷 ", highlight = "Constant" },
           reviewing = { raw = "[r]", rendered = "󰨮 ", highlight = "DiagnosticOk" },
           -- 조사 상태: 분석 / 확인
           analyzing = { raw = "[a]", rendered = "󰍉 ", highlight = "DiagnosticInfo" }, -- md-magnify
-          checking = { raw = "[c]", rendered = "󰏒 ", highlight = "DiagnosticHint" }, -- md-owl
-          progress = { raw = "[/]", rendered = "󰦕 ", highlight = "DiagnosticInfo" },
+          checking = { raw = "[c]", rendered = "󰏒 ", highlight = "DiagnosticOk" }, -- md-owl
+          progress = { raw = "[/]", rendered = "󰐌 ", highlight = "Constant" },
           blocked = { raw = "[!]", rendered = "󰗖 ", highlight = "DiagnosticError" },
           question = { raw = "[?]", rendered = "󰘥 ", highlight = "DiagnosticHint" },
           cancelled = { raw = "[~]", rendered = "󰅘 ", highlight = "Comment" },
