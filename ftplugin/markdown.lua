@@ -88,3 +88,10 @@ vim.keymap.set("n", "gd", function()
     vim.fn.search(pat, "cw")
   end
 end, { buffer = true, desc = "Follow markdown link / LSP definition" })
+
+-- Draw the ```mermaid block under the cursor as text in an overlay.
+-- On request rather than on CursorMoved: the overlay takes focus and most of
+-- the screen, which would get in the way while moving through the file.
+vim.keymap.set("n", "<leader>mt", function()
+  require("config.markdown_mermaid").open()
+end, { buffer = true, desc = "Show mermaid diagram as text" })
