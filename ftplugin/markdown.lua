@@ -88,3 +88,11 @@ vim.keymap.set("n", "gd", function()
     vim.fn.search(pat, "cw")
   end
 end, { buffer = true, desc = "Follow markdown link / LSP definition" })
+
+-- Show the diagram under the cursor in a floating window.
+-- Snacks already opens it on CursorMoved, but once that window is dismissed
+-- there is no way to ask for it again without leaving the block and coming
+-- back, so bind the call directly.
+vim.keymap.set("n", "<leader>mi", function()
+  Snacks.image.hover()
+end, { buffer = true, desc = "Preview diagram under cursor" })
