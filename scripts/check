@@ -32,7 +32,8 @@ for test_file in \
   "$ROOT/tests/theme_highlight_spec.lua" \
   "$ROOT/tests/folding_anchor_spec.lua" \
   "$ROOT/tests/folding_sidecar_spec.lua" \
-  "$ROOT/tests/folding_adapter_smoke.lua"; do
+  "$ROOT/tests/folding_adapter_smoke.lua" \
+  "$ROOT/tests/markdown_mermaid_spec.lua"; do
   nvim --headless -n -u NONE -l "$test_file"
 done
 
