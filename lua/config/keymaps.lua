@@ -27,14 +27,16 @@ keymap.set("n", "<M-k>", "<C-y>") -- Scroll viewport up (keep cursor fixed)
 
 -- custom jumplist backward navigation (g[)
 vim.keymap.set("n", "g[", function()
-  local key = vim.api.nvim_replace_termcodes("<C-o>", true, false, true)
-  vim.api.nvim_feedkeys(key, "n", false)
+  require("config.workspace").jump("<C-o>")
 end, { noremap = true, silent = true })
+
+vim.keymap.set("n", "<C-o>", function()
+  require("config.workspace").jump("<C-o>")
+end, { desc = "Jump back" })
 
 -- custom jumplist forward navigation (g])
 vim.keymap.set("n", "g]", function()
-  local key = vim.api.nvim_replace_termcodes("<C-i>", true, false, true)
-  vim.api.nvim_feedkeys(key, "n", false)
+  require("config.workspace").jump("<C-i>")
 end, { noremap = true, silent = true })
 
 -- clear search highlights
