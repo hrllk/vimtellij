@@ -54,6 +54,7 @@ runs it under `nvim --headless -u NONE` with no config loaded at all.
 | `folding_sidecar.lua` | `plugins/editor/folding.lua` |
 | `folding_adapter.lua` | `plugins/editor/folding.lua` |
 | `markdown_task_scope.lua` | `plugins/editor/markdown.lua` |
+| `workspace.lua` | `ftplugin/markdown.lua`, `config/keymaps.lua` |
 | `snacks_dashboard.lua` | `plugins/snacks.lua` |
 | `snacks/` | `plugins/snacks.lua` |
 

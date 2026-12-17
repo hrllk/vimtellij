@@ -82,7 +82,10 @@ vim.keymap.set("n", "gd", function()
     vim.ui.open(path)
     return
   end
+  local from = vim.api.nvim_get_current_buf()
   vim.cmd.edit(vim.fn.fnameescape(path))
+  -- A link can lead into another workspace; take the explorer and pickers along.
+  require("config.workspace").follow(from)
   if anchor and anchor ~= "" then
     local pat = "\\c^#\\+\\s\\+" .. vim.fn.escape(anchor, "\\/.*$^~[]"):gsub("%-", "[- ]")
     vim.fn.search(pat, "cw")
